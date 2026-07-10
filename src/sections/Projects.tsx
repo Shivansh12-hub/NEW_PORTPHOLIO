@@ -21,8 +21,8 @@ const projects = [
       "AWS",
       "Nginx"
     ],
-    link: "YOUR_LIVE_DEMO",
-    github: "YOUR_ECOMMERCE_REPO"
+    link: "https://e-commerce-chi-ecru-37.vercel.app",
+    github: "https://github.com/Shivansh12-hub/E-commerce.git"
   },
 
   {
@@ -43,7 +43,7 @@ const projects = [
       "Nodemailer"
     ],
     link: "YOUR_LIVE_DEMO",
-    github: "YOUR_STUDYNOTION_REPO"
+    github: "https://github.com/Shivansh12-hub/Study_Notion.git"
   },
 
   {
@@ -63,7 +63,7 @@ const projects = [
       "REST API"
     ],
     link: "YOUR_LIVE_DEMO",
-    github: "YOUR_VIDEOTUBE_REPO"
+    github: "https://github.com/Shivansh12-hub/video-tube.git"
   },
 
 ];
