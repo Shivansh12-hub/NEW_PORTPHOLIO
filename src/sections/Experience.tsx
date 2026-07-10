@@ -1,24 +1,24 @@
 import { motion } from 'framer-motion';
 
 const experiences = [
-    {
-        company: 'Visionary Tech',
-        role: 'Senior UI/UX Designer',
-        period: '2022 — Present',
-        desc: 'Leading the design system initiative, improving consistency across 5+ products. Collaborating with engineers to ensure high-fidelity implementation of cinematic UIs.'
-    },
-    {
-        company: 'BlueWave Digital',
-        role: 'Frontend Engineer',
-        period: '2020 — 2022',
-        desc: 'Developed high-performance web applications using React and Next.js. Optimized core web vitals resulting in a 30% increase in organic traffic.'
-    },
-    {
-        company: 'Creative Labs',
-        role: 'Product Designer',
-        period: '2018 — 2020',
-        desc: 'Designed user-centric interfaces for mobile and web. Conducted user research and usability testing to iterate on product features.'
-    }
+  {
+    company: "MLCOE, Ajay Kumar Garg Engineering College",
+    role: "Backend Developer (Core Member)",
+    period: "2025 — Present",
+    desc: "Developing scalable backend applications using Node.js, Express.js, and MongoDB. Designing RESTful APIs, implementing JWT authentication, role-based access control, input validation, and collaborating with frontend and ML teams to deliver production-ready solutions."
+  },
+  {
+    company: "Personal Projects",
+    role: "MERN Stack Developer",
+    period: "2024 — Present",
+    desc: "Built multiple full-stack applications including an E-Commerce Platform, StudyNotion LMS, and VideoTube. Worked on secure authentication, payment gateway integration, Cloudinary media management, MongoDB optimization, and scalable backend architecture."
+  },
+  {
+    company: "Self-Learning & Open Source",
+    role: "Backend & Cloud Enthusiast",
+    period: "2025 — Present",
+    desc: "Continuously learning backend engineering, AWS EC2, Docker, Nginx, PM2, Linux, and system design while strengthening problem-solving skills through real-world projects and modern development practices."
+  }
 ];
 
 const Experience = () => {

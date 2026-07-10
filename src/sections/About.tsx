@@ -31,15 +31,20 @@ const About = () => {
                         </div>
 
                         <div className="grid grid-cols-2 gap-8 mt-12">
-                            <div>
-                                <h4 className="text-3xl font-bold text-white mb-1">06+</h4>
-                                <p className="text-white/40 text-sm uppercase tracking-widest font-medium">Years Experience</p>
-                            </div>
-                            <div>
-                                <h4 className="text-3xl font-bold text-white mb-1">40+</h4>
-                                <p className="text-white/40 text-sm uppercase tracking-widest font-medium">Projects Delivered</p>
-                            </div>
-                        </div>
+    <div>
+        <h4 className="text-3xl font-bold text-white mb-1">4+</h4>
+        <p className="text-white/40 text-sm uppercase tracking-widest font-medium">
+            Major Projects
+        </p>
+    </div>
+
+    <div>
+        <h4 className="text-3xl font-bold text-white mb-1">15+</h4>
+        <p className="text-white/40 text-sm uppercase tracking-widest font-medium">
+            Projects Delivered
+        </p>
+    </div>
+</div>
                     </motion.div>
 
                     <motion.div
