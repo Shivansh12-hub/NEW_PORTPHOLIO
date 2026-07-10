@@ -9,12 +9,36 @@ import {
 } from 'lucide-react';
 
 const skills = [
-    { name: 'Backend Eng', icon: <Terminal size={24} />, desc: 'Building robust, scalable server-side systems with Node.js & Express.' },
-    { name: 'Database Design', icon: <Cpu size={24} />, desc: 'Architecting efficient data models and optimizing MongoDB/NoSQL performance.' },
-    { name: 'API Architecture', icon: <Globe size={24} />, desc: 'Designing secure, RESTful APIs with clear documentation and standards.' },
-    { name: 'Security & Auth', icon: <Zap size={24} />, desc: 'Implementing JWT, OAuth, and secure password hashing with Bcrypt.' },
-    { name: 'Payment Systems', icon: <Layers size={24} />, desc: 'Integrating complex payment gateways like Razorpay for seamless transactions.' },
-    { name: 'Cloud Services', icon: <Wind size={24} />, desc: 'Leveraging Cloudinary and other services for media and asset management.' },
+  {
+    name: "Backend Development",
+    icon: <Terminal size={24} />,
+    desc: "Building scalable backend applications using Node.js, Express.js, REST APIs, and MVC architecture."
+  },
+  {
+    name: "Database Engineering",
+    icon: <Cpu size={24} />,
+    desc: "Designing MongoDB schemas, optimizing queries with indexing and aggregation pipelines, and managing efficient data models."
+  },
+  {
+    name: "Authentication & Security",
+    icon: <Zap size={24} />,
+    desc: "Implementing JWT Access/Refresh Tokens, RBAC, Bcrypt password hashing, middleware, and secure API authorization."
+  },
+  {
+    name: "Cloud & DevOps",
+    icon: <Wind size={24} />,
+    desc: "Deploying applications on AWS EC2 using Docker, Nginx, PM2, Linux, and cloud hosting platforms."
+  },
+  {
+    name: "Payment & Integrations",
+    icon: <Layers size={24} />,
+    desc: "Integrating Razorpay, Cloudinary, Nodemailer, and third-party APIs to build production-ready applications."
+  },
+  {
+    name: "Frontend Development",
+    icon: <Globe size={24} />,
+    desc: "Developing responsive user interfaces using React.js, Redux Toolkit, Tailwind CSS, and Vite."
+  }
 ];
 
 const Skills = () => {

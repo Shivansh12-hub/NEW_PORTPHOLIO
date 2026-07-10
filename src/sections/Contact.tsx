@@ -11,19 +11,29 @@ const Contact = () => {
                         {/* Left Column - Text */}
                         <div className="p-8 md:p-16 border-b md:border-b-0 md:border-r border-white/10">
                             <motion.p
-                                initial={{ opacity: 0, x: -20 }}
-                                whileInView={{ opacity: 1, x: 0 }}
-                                className="text-accent-glow font-medium tracking-[0.2em] uppercase text-sm mb-4"
-                            >
-                                Get in Touch
-                            </motion.p>
-                            <motion.h2
-                                initial={{ opacity: 0, y: 20 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                className="text-4xl md:text-6xl font-bold mb-8 leading-tight"
-                            >
-                                Let’s create <br /> something <br /> legendary.
-                            </motion.h2>
+    initial={{ opacity: 0, x: -20 }}
+    whileInView={{ opacity: 1, x: 0 }}
+    className="text-accent-glow font-medium tracking-[0.2em] uppercase text-sm mb-4"
+>
+    Let's Connect
+</motion.p>
+
+<motion.h2
+    initial={{ opacity: 0, y: 20 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    className="text-4xl md:text-6xl font-bold mb-8 leading-tight"
+>
+    Let's build <br />
+    something <br />
+    impactful.
+</motion.h2>
+
+<p className="text-white/50 text-lg mb-12 font-light leading-relaxed">
+    I'm a Backend Developer passionate about building scalable web
+    applications using the MERN stack. Currently looking for internship
+    opportunities where I can contribute, learn from experienced engineers,
+    and build products that solve real-world problems.
+</p>
                             <p className="text-white/40 text-lg mb-12 font-light">
                                 Available for freelance opportunities and full-time senior roles.
                                 I'm always open to discussing new projects, creative ideas or
@@ -61,7 +71,7 @@ const Contact = () => {
                             <div className="p-8 rounded-3xl border border-white/10 relative overflow-hidden group">
                                 <div className="absolute inset-0 bg-accent-glow/5 opacity-0 group-hover:opacity-100 transition-opacity" />
                                 <h4 className="text-xl font-bold mb-4 relative z-10">Direct Contact</h4>
-                                <p className="text-white/60 relative z-10">Bengaluru, India</p>
+                                <p className="text-white/60 relative z-10">Ghaziabad, India</p>
                                 <p className="text-white/60 relative z-10 mt-1">+91 9795512130</p>
                                 <div className="flex items-center gap-2 mt-4 relative z-10">
                                     <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
@@ -73,7 +83,7 @@ const Contact = () => {
                 </GlassCard>
 
                 <footer className="mt-32 text-center text-white/20 text-sm font-medium tracking-widest uppercase pb-12">
-                    © 2026 portPholio. Designed and Built by Antigravity.
+                    © 2026 portPholio. Designed and Built by ~Shivansh.
                 </footer>
             </div>
         </section>

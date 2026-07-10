@@ -3,24 +3,69 @@ import GlassCard from '../components/GlassCard';
 import { ExternalLink, Github } from 'lucide-react';
 
 const projects = [
-    {
-        title: "StudyNotion — Server",
-        category: "Learning Management System / Backend API",
-        description: "A robust educational platform API with integrated Razorpay payments, Cloudinary media management, and complex course-section hierarchies.",
-        image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1000",
-        tags: ["Node.js", "Express", "MongoDB", "Razorpay", "Cloudinary", "Nodemailer"],
-        link: "https://github.com/Shivansh12-hub",
-        github: "https://github.com/Shivansh12-hub"
-    },
-    {
-        title: "VideoTube Backend",
-        category: "Video Sharing / Social Media",
-        description: "Feature-rich video backend supporting subscriptions, social interactions (likes/comments), playlist management, and secure JWT-based authentication.",
-        image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=1000",
-        tags: ["Node.js", "Express", "MongoDB", "Multer", "JWT", "Bcrypt"],
-        link: "https://github.com/Shivansh12-hub",
-        github: "https://github.com/Shivansh12-hub"
-    }
+  {
+    title: "Enterprise E-Commerce Platform",
+    category: "Full Stack MERN Application",
+    description:
+      "Developed a scalable e-commerce platform featuring JWT authentication, role-based access control, product and category management, shopping cart, secure order processing, Cloudinary media uploads, and an admin dashboard. Containerized the backend using Docker and deployed services on AWS EC2 with Nginx and PM2.",
+    image:
+      "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&q=80&w=1000",
+    tags: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Cloudinary",
+      "Docker",
+      "AWS",
+      "Nginx"
+    ],
+    link: "YOUR_LIVE_DEMO",
+    github: "YOUR_ECOMMERCE_REPO"
+  },
+
+  {
+    title: "StudyNotion LMS",
+    category: "Learning Management System",
+    description:
+      "Built a full-stack Learning Management System with secure authentication, Razorpay payment integration, course enrollment, instructor dashboards, progress tracking, email notifications, and Cloudinary-based media management using a scalable MERN architecture.",
+    image:
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1000",
+    tags: [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "React",
+      "Razorpay",
+      "Cloudinary",
+      "JWT",
+      "Nodemailer"
+    ],
+    link: "YOUR_LIVE_DEMO",
+    github: "YOUR_STUDYNOTION_REPO"
+  },
+
+  {
+    title: "VideoTube",
+    category: "Video Sharing Platform",
+    description:
+      "Designed and developed the backend of a YouTube-inspired platform with 20+ REST APIs supporting video uploads, playlists, subscriptions, comments, likes, watch history, and JWT-based authentication. Implemented Multer, Cloudinary, MongoDB aggregation pipelines, and secure media management.",
+    image:
+      "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&q=80&w=1000",
+    tags: [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Multer",
+      "Cloudinary",
+      "REST API"
+    ],
+    link: "YOUR_LIVE_DEMO",
+    github: "YOUR_VIDEOTUBE_REPO"
+  },
+
 ];
 
 const Projects = () => {
